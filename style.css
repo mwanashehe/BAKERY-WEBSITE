@@ -246,3 +246,40 @@ td {
   padding: 18px;
   font-size: 18px;
 }
+
+@media screen and (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+  .product-container {
+    flex-direction: column;
+  }
+  .product-card {
+    width: 100%;
+  }
+  .price-section {
+    padding: 40px;
+  }
+  .price-container {
+    flex-direction: column;
+  }
+  .price-description {
+    width: 100%;
+  }
+  .price-table {
+    width: 100%;
+  }
+  .contact-section {
+    flex-direction: column;
+  }
+  .contact-info {
+    width: 100%;
+  }
+  .contact-form {
+    width: 100%;
+  }
+  .footer {
+    font-size: 12px;
+  }
+}
